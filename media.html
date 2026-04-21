@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media</title>
+    <link rel="stylesheet" href="media.css" />
+  </head>
+  <body>
+    <header>
+      <h1>HTML Media</h1>
+      <p>HTML lets us add video, audio and other media to a webpage.</p>
+    </header>
+
+    <main class="container">
+      <!-- Video -->
+      <section>
+        <h2>Video</h2>
+        <p>We use the <code>&lt;video&gt;</code> tag to add a video.</p>
+        <p>
+          The controls attribute adds play, pause, volume and fullscreen
+          buttons.
+        </p>
+
+        <video controls width="100%" poster="/media/poster.jpg" autoplay>
+          <source src="/media/meeting.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </section>
+
+      <section>
+        <h2>Useful video attributes</h2>
+        <p>Videos can use extra attributes to change their behaviour</p>
+
+        <div class="example-box">
+          <p><strong>Common video attributes:</strong></p>
+          <ul>
+            <li><code>controls</code> = show video controls</li>
+            <li><code>autoplay</code> = start video automatically</li>
+            <li><code>loop</code> = repeat the video</li>
+            <li><code>muted</code> = video starts with no sound</li>
+            <li><code>poster</code> = image shown before the video plays</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Audio -->
+      <section>
+        <h2>Audio</h2>
+        <p>We use the <code>&lt;audio&gt;</code> tag to add sound or music.</p>
+
+        <audio controls>
+          <source src="/media/funk.mp3" type="audio/mp3" />
+          Your browser does not support audio.
+        </audio>
+      </section>
+
+      <!-- Audio attributes -->
+      <section>
+        <h2>Useful audio attributes</h2>
+        <p>Audio uses many of the same attribues as video</p>
+
+        <div class="example-box">
+          <p><strong>Common audio attributes:</strong></p>
+          <ul>
+            <li><code>controls</code> = show audio controls</li>
+            <li><code>autoplay</code> = start audio automatically</li>
+            <li><code>loop</code> = repeat the audio</li>
+            <li><code>muted</code> = audio starts with no sound</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Iframe -->
+      <section>
+        <h2>Iframe</h2>
+        <p>
+          We use the <code>&lt;iframe&gt;</code> tag to embed another webpage or
+          video inside our page.
+        </p>
+
+        <iframe
+          src="https://www.google.com/maps/embed?..."
+          title="google maps"
+          allowfullscreen
+        ></iframe>
+      </section>
+
+      <!-- Iframe notes -->
+      <section>
+        <h2>Important iframe attributes</h2>
+        <p>Iframes often need extra attributes to work well</p>
+
+        <div class="example-box">
+          <p><strong>Common iframe attributes</strong></p>
+          <ul>
+            <li><code>src</code> = the page or video to show</li>
+            <li><code>title</code> = description for accessibility</li>
+            <li><code>allowfullscreen</code> = allows fullscreen video</li>
+            <li>
+              <code>width</code> and <code>height</code> = size of the iframe
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SUMMARY -->
+      <section>
+        <h2>Summary</h2>
+        <div class="summary">
+          <p><code>&lt;img&gt;</code> = image</p>
+          <p><code>&lt;video&gt;</code> = video</p>
+          <p><code>&lt;audio&gt;</code> = audio</p>
+          <p><code>&lt;iframe&gt;</code> = embedded webpage or video</p>
+          <p><code>controls</code> = adds media controls</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
